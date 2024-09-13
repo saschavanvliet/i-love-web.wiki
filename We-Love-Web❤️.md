@@ -24,12 +24,12 @@ Een ander voorbeeld: hij ontwikkelde een eigen lettertype met een variabel font.
 ### Toegankelijkheid
 Vasilis vertelde nog iets over toegankelijkheid. Dit is een onderwerp waar we volgende sprint mee te maken krijgen. Als voorbeeld gaf hij het kleine liftje bij de ingang van het HvA. Dit liftje is gemaakt voor mensen die in een rolstoel zitten alleen het probleem is dat hij super langzaam omhoog en omlaag gaat. Zo'n 5 minuten om precies te zijn. Dit is natuurlijk echt veel te lang. Als er meerdere mensen tegelijkertijd ergens moeten zijn om een bepaalde tijd is dit helemaal niet mogelijk.
 
-Hij gaf nog een ander voorbeeld met een ontoegankelijke website: Het kan 2 minuten duren voordat je als blinde iets kan vinden. Dit terwijl iemand die geen beperking heeft diezelfde link binnen 2 seconden zou kunnen vinden. Conclusie; maak je site niet te ingewikkeld en zorg ervoor dat elk persoon zich kan navigeren op jouw website.
+Hij gaf nog een ander voorbeeld met een ontoegankelijke website: Het kan 2 minuten duren voordat je als blinde iets kan vinden. Dit terwijl iemand die geen beperking heeft diezelfde link binnen 2 seconden zou kunnen vinden. Conclusie; maak je site niet te ingewikkeld en zorg ervoor dat elk persoon zich kan navigeren op jouw website. 
 -->  
 Geluidinzicht.nl
 
 ### Wat heb ik meegekregen uit deze presentatie?
-Ik heb geleerd dat je echt super veel kan maken met css. Je hoeft niet alles op Google op te zoeken als je bijvoorbeeld een bepaald poppetje wil implementeren in je website. Daarnaast besef ik mij dat je website niet altijd saai en statisch hoeft te zijn, maar dat je ook animaties over je tekst heen mag gooien. Ten slotte blijf ik me erover verbazen hoe ontoegankelijk bepaalde facetten van de samenleving nog zijn. Zowel online als in het echt.
+Ik heb geleerd dat je echt super veel kan maken met css. Je hoeft niet alles op Google op te zoeken als je bijvoorbeeld een bepaald poppetje wil implementeren in je website. Daarnaast besef ik mij dat je website niet altijd saai en statisch hoeft te zijn, maar dat je ook animaties over je tekst heen mag gooien. Ten slotte blijf ik me erover verbazen hoe ontoegankelijk bepaalde facetten van de samenleving nog zijn. Zowel online als in het echt. Tegenwoordig komt is er wel steeds meer aandacht voor toegankelijkheid, dus dat is een hele positieve internationale ontwikkeling. Hopelijk zal er in de toekomst nog meer aandacht aan besteed worden.
 
 # 2023-2024 presentaties
 <details> <summary> Zie hier alle we-love-webs van mijn vorige schooljaar </summary>
