@@ -59,7 +59,7 @@ You can measure actual styles with container queries.
 
 
 Jaar 2
-# Vasilis van Gemert
+# Vasilis van Gemert - 13-09-2024
 - Was kunstenaar
 - Code kost niks dus makkelijk te gebruiken
 
@@ -71,4 +71,15 @@ Hij heeft meerdere poppetjes gemaakt met bepaalde functies. Met de letter L kan 
 
 Ook liet hij een voorbeeld zien met schilderijen. Hij had namelijk een toffe animatie gemaakt waarbij er een flip tevoorschijn kwam met de achterkant van het schilderij.
 
-Een ander voorbeeld was een voorbeeld met klokken. Hij vertelde een grappig verhaal over dat er in Griekenland minder strict wordt gedaan over de tijd.
+Een ander voorbeeld was een voorbeeld met klokken. Hij vertelde een grappig verhaal over dat er in Griekenland minder strict wordt gedaan over de tijd. Hij had ook andere klokken gemaakt met een ander soort tijd grootheid.
+
+Tip: maak je websites minder saai! Gebruik de leuke animaties en poppetjes etcetera, want dan wordt je site leuker om op te navigeren.
+
+Een ander voorbeeld: hij ontwikkelde een eigen lettertype met een variabel font. Als je typt lijkt het alsof het op een typemachine is gemaakt. Dit heeft hij gedaan door alle knoppen die aan de buitenkant zitten minder dik te maken.
+
+Toegankelijkheid: Voorbeeld lift. Het liftje voor iemand in een rolstoel gaat super langzaam. Als er meerdere mensen tegelijkertijd ergens moeten zijn om een bepaalde tijd is dit helemaal niet mogelijk.
+
+Ander voorbeeld met website: Het kan 2 minuten duren voordat je als blinde iets kan vinden. 
+Geluidinzicht.nl
+
+^^ Redenen waarom hij het web zo mooi vindt.
