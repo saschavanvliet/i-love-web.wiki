@@ -2,6 +2,11 @@ Hier vind je alle feedback die ik heb gegeven/gekregen. Ik vond het handig om ee
 
 Code en design review 6 september 2024
 
+<details> <summary> Live feedback in klas </summary>
+
+![image0 (8)](https://github.com/user-attachments/assets/02bcee30-94ea-4196-8ce5-622ea250d72d)
+</details>
+
 Gegeven issues:
 - https://github.com/ryryesther/your-tribe-profile-card/issues/4
 
