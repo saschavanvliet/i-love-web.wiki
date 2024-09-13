@@ -2,7 +2,36 @@ Hier zie je alle We Love Webs die ik heb gevolgd gedurende de hele opleiding. On
 
 'We Love Web' is eigenlijk een term die gegeven is vanuit de opleiding om presentaties aan te geven die worden gemaakt door externen. De presentaties worden dus niet gegeven door leraren van de opleiding, maar door mensen die daadwerkelijk werkzaam zijn in de wereld van frontend & design.
 
-# Jaar 1
+# 2024-2025 we-love-webs
+## Vasilis van Gemert - 13-09-2024
+- Was kunstenaar
+- Code kost niks dus makkelijk te gebruiken
+
+Flexbox, animaties. 'Is er een nieuwe css techniek? Dan kijk ik of ik dat bijvoorbeeld in mijn homepage kan gebruiken'. Vasilis is altijd bezig met kijken naar vernieuwing. Zo heeft hij van jongs af aan al een passie voor dingen maken en daarom voelt hij zich nauw verbonden met css. Hij grapte zelf dat hij niet zo goed is in Javascript, maar juist graag websites visueel aantrekkelijker wilde maken. 
+
+Zijn favoriete website: https://lovenonsense.com
+--> Zelf gemaakt; liefde voor onzinnige dingen.
+Hij heeft meerdere poppetjes gemaakt met bepaalde functies. Met de letter L kan je bijvoorbeeld een laser tevoorschijn laten komen in het ontwerp.
+
+Ook liet hij een voorbeeld zien met schilderijen. Hij had namelijk een toffe animatie gemaakt waarbij er een flip tevoorschijn kwam met aan de andere kant van het plaatje de achterkant van het schilderij. Dit is grappig, omdat het lijkt alsof je het kunstwerk omdraait als het ware.
+
+Een ander voorbeeld dat hij liet zien was een voorbeeld met klokken. Vasilis vertelde een grappig verhaal over dat er in Griekenland minder strict wordt gedaan over de tijd. Hij raakte geinspireerd en ontworp andere klokken met een ander soort tijd-grootheid.
+
+Hij gaf nog een tip: maak je websites minder saai! Gebruik de leuke animaties en poppetjes etcetera, want dan wordt je site leuker om op te navigeren.
+
+Een ander voorbeeld: hij ontwikkelde een eigen lettertype met een variabel font. Als je typt lijkt het alsof het op een typemachine is gemaakt. Dit heeft hij gedaan door alle knoppen die aan de buitenkant zitten minder dik te maken.
+
+### Toegankelijkheid
+Vasilis vertelde nog iets over toegankelijkheid. Dit is een onderwerp waar we volgende sprint mee te maken krijgen. Als voorbeeld gaf hij het kleine liftje bij de ingang van het HvA. Dit liftje is gemaakt voor mensen die in een rolstoel zitten alleen het probleem is dat hij super langzaam omhoog en omlaag gaat. Zo'n 5 minuten om precies te zijn. Dit is natuurlijk echt veel te lang. Als er meerdere mensen tegelijkertijd ergens moeten zijn om een bepaalde tijd is dit helemaal niet mogelijk.
+
+Hij gaf nog een ander voorbeeld met een ontoegankelijke website: Het kan 2 minuten duren voordat je als blinde iets kan vinden. Dit terwijl iemand die geen beperking heeft diezelfde link binnen 2 seconden zou kunnen vinden. Conclusie; maak je site niet te ingewikkeld en zorg ervoor dat elk persoon zich kan navigeren op jouw website.
+-->  
+Geluidinzicht.nl
+
+### Wat heb ik meegekregen uit deze presentatie?
+Ik heb geleerd dat je echt super veel kan maken met css. Je hoeft niet alles op Google op te zoeken als je bijvoorbeeld een bepaald poppetje wil implementeren in je website. Daarnaast besef ik mij dat je website niet altijd saai en statisch hoeft te zijn, maar dat je ook animaties over je tekst heen mag gooien. Ten slotte blijf ik me erover verbazen hoe ontoegankelijk bepaalde facetten van de samenleving nog zijn. Zowel online als in het echt.
+
+# 2023-2024 we-love-webs
 <details> <summary> Zie hier alle we-love-webs van het eerste jaar </summary>
 
 ## Lezing pre css day events
@@ -262,32 +291,3 @@ Wat zet je op je cv als je geen relevante werkervaring hebt? Gewoon eigen projec
 
 Ben je frontender of ben je software engineer? Officieel ben ik web engineer.
 </details>
-
-# Jaar 2
-## Vasilis van Gemert - 13-09-2024
-- Was kunstenaar
-- Code kost niks dus makkelijk te gebruiken
-
-Flexbox, animaties. 'Is er een nieuwe css techniek? Dan kijk ik of ik dat bijvoorbeeld in mijn homepage kan gebruiken'. Vasilis is altijd bezig met kijken naar vernieuwing. Zo heeft hij van jongs af aan al een passie voor dingen maken en daarom voelt hij zich nauw verbonden met css. Hij grapte zelf dat hij niet zo goed is in Javascript, maar juist graag websites visueel aantrekkelijker wilde maken. 
-
-Zijn favoriete website: https://lovenonsense.com
---> Zelf gemaakt; liefde voor onzinnige dingen.
-Hij heeft meerdere poppetjes gemaakt met bepaalde functies. Met de letter L kan je bijvoorbeeld een laser tevoorschijn laten komen in het ontwerp.
-
-Ook liet hij een voorbeeld zien met schilderijen. Hij had namelijk een toffe animatie gemaakt waarbij er een flip tevoorschijn kwam met aan de andere kant van het plaatje de achterkant van het schilderij. Dit is grappig, omdat het lijkt alsof je het kunstwerk omdraait als het ware.
-
-Een ander voorbeeld dat hij liet zien was een voorbeeld met klokken. Vasilis vertelde een grappig verhaal over dat er in Griekenland minder strict wordt gedaan over de tijd. Hij raakte geinspireerd en ontworp andere klokken met een ander soort tijd-grootheid.
-
-Hij gaf nog een tip: maak je websites minder saai! Gebruik de leuke animaties en poppetjes etcetera, want dan wordt je site leuker om op te navigeren.
-
-Een ander voorbeeld: hij ontwikkelde een eigen lettertype met een variabel font. Als je typt lijkt het alsof het op een typemachine is gemaakt. Dit heeft hij gedaan door alle knoppen die aan de buitenkant zitten minder dik te maken.
-
-### Toegankelijkheid
-Vasilis vertelde nog iets over toegankelijkheid. Dit is een onderwerp waar we volgende sprint mee te maken krijgen. Als voorbeeld gaf hij het kleine liftje bij de ingang van het HvA. Dit liftje is gemaakt voor mensen die in een rolstoel zitten alleen het probleem is dat hij super langzaam omhoog en omlaag gaat. Zo'n 5 minuten om precies te zijn. Dit is natuurlijk echt veel te lang. Als er meerdere mensen tegelijkertijd ergens moeten zijn om een bepaalde tijd is dit helemaal niet mogelijk.
-
-Hij gaf nog een ander voorbeeld met een ontoegankelijke website: Het kan 2 minuten duren voordat je als blinde iets kan vinden. Dit terwijl iemand die geen beperking heeft diezelfde link binnen 2 seconden zou kunnen vinden. Conclusie; maak je site niet te ingewikkeld en zorg ervoor dat elk persoon zich kan navigeren op jouw website.
--->  
-Geluidinzicht.nl
-
-### Wat heb ik meegekregen uit deze presentatie?
-Ik heb geleerd dat je echt super veel kan maken met css. Je hoeft niet alles op Google op te zoeken als je bijvoorbeeld een bepaald poppetje wil implementeren in je website. Daarnaast besef ik mij dat je website niet altijd saai en statisch hoeft te zijn, maar dat je ook animaties over je tekst heen mag gooien. Ten slotte blijf ik me erover verbazen hoe ontoegankelijk bepaalde facetten van de samenleving nog zijn. Zowel online als in het echt.
