@@ -1,6 +1,7 @@
 Hier vind je alle feedback die ik heb gegeven/gekregen. Ik vond het handig om een aparte pagina hiervoor aan te maken, zodat ik duidelijk overzicht heb van 
 
 Code en design review 6 september 2024
+
 Gegeven issues:
 - https://github.com/ryryesther/your-tribe-profile-card/issues/4
 
