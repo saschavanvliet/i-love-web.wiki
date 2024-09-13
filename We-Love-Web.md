@@ -32,7 +32,7 @@ Geluidinzicht.nl
 Ik heb geleerd dat je echt super veel kan maken met css. Je hoeft niet alles op Google op te zoeken als je bijvoorbeeld een bepaald poppetje wil implementeren in je website. Daarnaast besef ik mij dat je website niet altijd saai en statisch hoeft te zijn, maar dat je ook animaties over je tekst heen mag gooien. Ten slotte blijf ik me erover verbazen hoe ontoegankelijk bepaalde facetten van de samenleving nog zijn. Zowel online als in het echt.
 
 # 2023-2024 we-love-webs
-<details> <summary> Zie hier alle we-love-webs van het eerste jaar </summary>
+<details> <summary> Zie hier alle we-love-webs van mijn vorige schooljaar </summary>
 
 ## Lezing pre css day events
 
