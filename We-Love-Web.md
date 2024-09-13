@@ -2,7 +2,7 @@ Hier zie je alle We Love Webs die ik heb gevolgd gedurende de hele opleiding. On
 
 'We Love Web' is eigenlijk een term die gegeven is vanuit de opleiding om presentaties aan te geven die worden gemaakt door externen. De presentaties worden dus niet gegeven door leraren van de opleiding, maar door mensen die daadwerkelijk werkzaam zijn in de wereld van frontend & design.
 
-# 2024-2025 we-love-webs
+# 2024-2025 presentaties
 ## Vasilis van Gemert - 13-09-2024
 - Was kunstenaar
 - Code kost niks dus makkelijk te gebruiken
@@ -31,7 +31,7 @@ Geluidinzicht.nl
 ### Wat heb ik meegekregen uit deze presentatie?
 Ik heb geleerd dat je echt super veel kan maken met css. Je hoeft niet alles op Google op te zoeken als je bijvoorbeeld een bepaald poppetje wil implementeren in je website. Daarnaast besef ik mij dat je website niet altijd saai en statisch hoeft te zijn, maar dat je ook animaties over je tekst heen mag gooien. Ten slotte blijf ik me erover verbazen hoe ontoegankelijk bepaalde facetten van de samenleving nog zijn. Zowel online als in het echt.
 
-# 2023-2024 we-love-webs
+# 2023-2024 presentaties
 <details> <summary> Zie hier alle we-love-webs van mijn vorige schooljaar </summary>
 
 ## Lezing pre css day events
