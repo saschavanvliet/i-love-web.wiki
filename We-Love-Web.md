@@ -56,3 +56,19 @@ Contain : style ;
 Height : inline size ;
 Containment is invasive. There are too many side effects. 
 You can measure actual styles with container queries.
+
+
+Jaar 2
+# Vasilis van Gemert
+- Was kunstenaar
+- Code kost niks dus makkelijk te gebruiken
+
+Flexbox, animaties. Is er een nieuwe css techniek? Dan kijk ik of ik dat bijvoorbeeld in mijn homepage kan gebruiken.
+
+Zijn favoriete website: https://lovenonsense.com
+--> Zelf gemaakt; liefde voor onzinnige dingen.
+Hij heeft meerdere poppetjes gemaakt met bepaalde functies. Met de letter L kan je bijvoorbeeld een laser tevoorschijn laten komen in het ontwerp.
+
+Ook liet hij een voorbeeld zien met schilderijen. Hij had namelijk een toffe animatie gemaakt waarbij er een flip tevoorschijn kwam met de achterkant van het schilderij.
+
+Een ander voorbeeld was een voorbeeld met klokken. Hij vertelde een grappig verhaal over dat er in Griekenland minder strict wordt gedaan over de tijd.
