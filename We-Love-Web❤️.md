@@ -3,6 +3,54 @@ Hier zie je alle We Love Webs die ik heb gevolgd gedurende de hele opleiding. On
 'We Love Web' is eigenlijk een term die gegeven is vanuit de opleiding om presentaties aan te geven die worden gemaakt door externen. De presentaties worden dus niet gegeven door leraren van de opleiding, maar door mensen die daadwerkelijk werkzaam zijn in de wereld van frontend & design.
 
 # 2024-2025 presentaties
+## Kilian Valkhof - 14-02-2025
+- Net een huis gekocht in Zoetermeer
+- Maker van Polypane vanuit zijn zolderkamer
+
+Met iedere klik kreeg je vroeger 15 cent. Vanaf zijn twaalfde verdiende hij al geld met het maken van website. Op zijn middelbare school werd de website van de school beheerd door leerlingen. Dat vond hij erg interessant en vanaf zijn zestiende begon hij zijn eigen bedrijf. Hij wilde namelijk officieel geld verdienen met het maken van websites.
+
+Wat heeft hij onder andere gemaakt?
+- Hij maakte een css framework zodat er een vaste styling zou bestaan voor verschillende websites.
+- Plugin gridbuilder.
+- Grafico Javascript charting library voor zijn stage.
+- Trimage image compressor (gemaakt in python).
+- f.lux (gemaakt in python), scherm wordt geler gemaakt naarmate het later wordt op de dag. 
+- FromScratch. --> texteditor. Alles wordt automatisch opgeslagen in deze app. alles wordt ook automatisch ingedend. 
+- Polypane!!
+
+Designen in sketch in 2025 want frames werken handiger en logischer dan in photoshop.
+
+Board in browser --> Polypane --> Button
+
+In 2019 was hij even werkloos, maar hij wilde graag weer aan het werk. Hij was namelijk weggegaan bij zijn vorige bedrijf. 
+
+Devtools, toegankelijkheid werd veel belangrijker voor Kilian. Het toevoegen van toegankelijkheidstesten is heel nieuw en het werd helemaal niet echt gebruikt. Dit is nu bij Polypane heel populair, want er wordt een grote nadruk gelegd op deze testen. 
+
+De basis van Polypane is Electron. 
+- React
+- NodeJS
+- Javascript
+
+Communicatie
+- React state
+- Inter Process Communication (IPC)
+- Message bus
+- Message Ports
+- Chrome Devtools protocol
+
+Tijd gestoken in het ondersteunen van extenties. Error messages geimplementeerd.
+
+6 jaar lang iedere maand een nieuwe versie van Polypane.
+
+Hij had ook tijd voor side projects. 
+- Zoals een site waar hij verschillende kleuren ergens neerzette waardoor hij gemakkelijker een design system kon bouwen. 
+- Polypane Go voor Ipad. 
+
+Tip: BLIJF SITE PROJECTS DOEN om bijvoorbeeld jezelf nieuwe dingen uit te leren en te kijken wat jij echt leuk vindt.
+
+Komende zomer is Polypane tien jaar oud. Er is echter nog genoeg te doen en er zijn nog genoeg ideeën voor de volgende jaren. Een website is nooit helemaal af.
+
+
 ## Vasilis van Gemert - 13-09-2024
 - Was kunstenaar
 - Code kost niks dus makkelijk te gebruiken
