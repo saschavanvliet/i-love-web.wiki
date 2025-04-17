@@ -1,5 +1,5 @@
 ## Vragenlijst JavaScript maart 2025
-40 punten!!
+39 punten!!
 0 pnt - Ik ben hier nog niet aan toe gekomen 🫣
 
 1 pnt - Ik heb hiermee geëxperimenteerd, maar ik weet nog niet goed wat dit is 😅
@@ -10,7 +10,7 @@
 
 1. Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt: 2 punten
 
-2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt: 2 punten
+2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt: 1 punt
 
 3. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js: 3 punten
 
@@ -59,7 +59,7 @@
 25. Ik kan formulierdata die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API: 0 punten
 
 ## Vragenlijst JavaScript april 2025
- punten!!
+ 47 punten!!
 0 pnt - Ik ben hier nog niet aan toe gekomen 🫣
 
 1 pnt - Ik heb hiermee geëxperimenteerd, maar ik weet nog niet goed wat dit is 😅
@@ -80,7 +80,7 @@
 
 6. Ik heb een strategie voor debuggen inNodeJS: 1 punt
 
-7. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen: 1 punt
+7. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen: 2 punt
 
 8. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken: 2 punten
 
@@ -96,9 +96,9 @@
 
 14. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view: 3 punten
 
-15. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view omHTML te renderen: 2 punten
+15. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen: 3 punten
 
-16. Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld: 1 punt
+16. Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld: 2 punten
 
 17. Ik heb een strategie voor debuggen in Liquid: 1 punt
 
@@ -108,14 +108,14 @@
 
 20. Ik kan data uit eenREST API filteren of sorteren: 1 punt
 
-21. Ik snap wat het async keyword doet in JavaScript-code: 2 punten
+21. Ik snap wat het async keyword doet in JavaScript-code: 3 punten
 
 22. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON: 0 punten
 
-23. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten: 1 punt
+23. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten: 2 punt
 
-24. Ik kan formulier data die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina: 0 punten
+24. Ik kan formulier data die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina: 1 punt
 
-25. Ik kan formulierdata die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API: 0 punten
+25. Ik kan formulierdata die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API: 2 punten
 
 
