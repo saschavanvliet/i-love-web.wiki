@@ -114,8 +114,8 @@
 
 23. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten: 2 punt
 
-24. Ik kan formulier data die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina: 1 punt
+24. Ik kan formulier data die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina: 1 punt
 
-25. Ik kan formulierdata die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API: 2 punten
+25. Ik kan formulierdata die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API: 2 punten
 
 
