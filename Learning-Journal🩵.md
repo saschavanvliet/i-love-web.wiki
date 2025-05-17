@@ -50,7 +50,7 @@ Vandaag hadden we weer een expo voorbereid waarin we de [gezamenlijke website](h
 
 ## Sprint 8 (Server Side Rendering)
 
-### Maandag 3 maart
+### Maandag 3 maart (week 1)
 Sprintplanning gehad over Server-Side Rendering met uitleg over de leertaak en de werkwijze. Deze sprint is erg kort en is vooral gericht op het correct ophalen van data. Wat heb ik gedaan?
 - Opdrachtgever gekozen: Bieb in Bloei
 - Briefing voorbereid en vervolgens de [debriefing](https://github.com/saschavanvliet/server-side-rendering-server-side-website?tab=readme-ov-file#debriefing-opdrachtgever) gemaakt en opgestuurd naar de opdrachtgever.
@@ -64,7 +64,7 @@ Ik heb een Code/Design-review gedaan om te testen of de [website](https://server
 
 ----------------
 
-### Maandag 10 maart
+### Maandag 10 maart (week 2)
 Workshop gevolgd over Routing, Request en Response over URL design, Routes en Request parameters gebruiken om data te laden.
 
 ### Woensdag 12 maart
@@ -77,14 +77,52 @@ Vandaag hebben we een retrospect gedaan waarbij we terugkijken op sprint 8. Ik h
 
 ## Sprint 9 (The Web is For Everyone)
 
-### Maandag 17 maart
-Sprintplanning over The Web is for Everyone met uitleg over deze sprint, de leertaak en de werkwijze,
+### Maandag 17 maart (week 1)
+
+Sprintplanning:
+
+- Repo klaargezet
+- Planning maken
+- Projectboard maken en sprint review verwerken
+- [UGC & Progressive Enhancement](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/user-generated-content.md)
 
 ### Woensdag 19 maart
-Workshop UI states over het onwerpen en bouwen van UI states zodat een gebruiker goede feedback krijgt
+Workshop over [UI states](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/ui-states.md). Als je een user interactie ontwerpt met een POST (zoals het opslaan van stekjes) is het belangrijk dat de gebruiker weet dat er iets daadwerkelijk wordt geladen. Je kan dan bijvoorbeeld een loading state maken. Ik was niet bij deze workshop, dus ik zou graag dit nog willen leren en implementeren in mijn website.
 
 ### Vrijdag 21 maart
-Code/Design-review test de UI states voor het posten en bewaren van data op de server
+Er stond een [code/design ](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/code-design-review-ui-states.md) review op het programma over het POSTen, maar helaas was ik ziek. 
+- Testen op verschillende devices
+
+------------------
+
+### Maandag 24 maart (week 2)
+Workshop gevolgd Progressive Enhancement deeltaak over het ontwerpen en bouwen van een website volgens het principe van [Progressive Enhancement](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md). Ik heb drie mini [interacties](saschavanvliet.github.io/progressive-enhancement/) progressive enhanced gemaakt. Repo: https://github.com/saschavanvliet/progressive-enhancement.
+
+### Woensdag 26 maart
+Ik heb vandaag een interessante workshop gevolgd over Browsers en Feature detection over browsers en hoe je kunt testen welke techniek je kan gebruiken in een browser. In Css kan je bijvoorbeeld @supports gebruiken om te kijken of een browser een bepaalde property ondersteunt.
+
+### Vrijdag 28 maart
+Code/Design Review gedaan met verschillende apparaten om te testen of de website toegankelijk is op oudere apparaten. Zo heb ik geleerd dat niet alles werkt in een oude website. 
+
+------------
+
+### Maandag 31 maart
+Workshop gevolgd Client-Side Fetch met Server-side partials over het client-side fetchen van data volgens het principe van Progressive Enhancement. PE is belangrijk omdat een website ten allen tijden moet kunnen functioneren. Ik heb geleerd hoe ik beter in lagen kan werken en ik snap nu het nut van op deze manier werken beter. 
+
+### Woensdag 2 april
+Vandaag heb ik in de wrap-up mijn sprint review voorbereid door een READme te schrijven en door de laatste puntjes op de i te zetten. 
+
+### Donderdag 3 april
+Ik heb een [sprint review](https://github.com/saschavanvliet/the-web-is-for-everyone-interactive-functionality/issues/12) gedaan met mijn opdrachtgever. 
+
+### Vrijdag 4 april
+Het is de laatste dag van de sprint en dat betekent: Retrospect. We kijken dan terug op de afgelopen 3 sprints en we bereiden het assessment voor. Ik heb gereflecteerd op Methodisch handelen, Communiceren en Probleemoplossend vermogen.
+
+--------------
+
+## Sprint 10
+
+
 
 
 
