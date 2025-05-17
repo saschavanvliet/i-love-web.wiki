@@ -1,6 +1,6 @@
 # Semester 2
 
-## Sprint 7
+## Sprint 7 (Connect Your Tribe)
 
 ### Maandag 3 februari (week 1)
 [Sprint planning](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/sprint-planning.md) gedaan waarbij ik de leertaken en de werkwijze van het aankomende semester uitgelegd heb gekregen --> Connect Your Tribe.
@@ -38,13 +38,55 @@ Code/Design-review over het design van mijn [squad pagina](https://connect-your-
 Vakantie (week 3)
 
 ### Maandag 24 februari (week 4)
-Workshop User Generated Content over het posten en bewaren van data, inloop 9:00, start 9:30. 
+Vandaag heb ik een workshop bijgewoond over het [POSTen](https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/user-generated-content.md#oefenen-met-een-post) van data. We moeten nu onze oude code achterwege laten (kill your darlings) en we beginnen met een nieuwe gezamenlijke website. We werken in hetzelfde groepje als die van vorige week en ik werk samen met Renzo en Safae. We hebben een ontwerp gekozen en elementen van iedereen hierin meegenomen.
 
 ### Woensdag 26 februari 
-WRAP-UP Hoe ver ben je gekomen? Één website van 3 versie maken, presentatie plannen en voorbereiden, inloop 9:00, start 9:30. 
+Vandaag hebben we een wrapup gedaan (+standup) om te kijken hoe ver we samen zijn gekomen met de website. Daarnaast is het fijn om even te kijken of er groepsleden zijn die nog hulp nodig hebben met bepaalde dingen. 
 
 ### Vrijdag 28 februari
-Retrospect sprint 7 terugkijken op de afgelopen sprint, wat heb je geleerd en wat kun je de volgende keer beter doen. Reflecteren op Samenwerken, Probleemoplossend vermogen en Lerend vermogen, inloop 9:00, start 9:30. 
+Vandaag hadden we weer een expo voorbereid waarin we de [gezamenlijke website](https://connect-your-tribe-team-squad-page-0i5a.onrender.com/) hebben getoond. We hadden daarnaast nog een retrospect waarbij we terugkijken op sprint 7. We hebben bewijslast verzameld voor Samenwerken, Probleemoplossend vermogen en Lerend vermogen.
+
+----------------
+
+## Sprint 8 (Server Side Rendering)
+
+### Maandag 3 maart
+Sprintplanning gehad over Server-Side Rendering met uitleg over de leertaak en de werkwijze. Deze sprint is erg kort en is vooral gericht op het correct ophalen van data. Wat heb ik gedaan?
+- Opdrachtgever gekozen: Bieb in Bloei
+- Briefing voorbereid en vervolgens de [debriefing](https://github.com/saschavanvliet/server-side-rendering-server-side-website?tab=readme-ov-file#debriefing-opdrachtgever) gemaakt en opgestuurd naar de opdrachtgever.
+- Schetsen gemaakt 
+
+### Woensdag 5 maart
+Data gefetcht uit Directus met JSON-data van Bieb in Bloei. Workshop gevolgd over het fetchen van data en hoe je dit kan gebruiken in Liquid om HTML te renderen.
+
+### Vrijdag 7 maart
+Ik heb een Code/Design-review gedaan om te testen of de [website](https://server-side-rendering-server-side-website-dkla.onrender.com/) enigzins oke is. Mijn website is niet visueel heel goed gestyled nog, maar ik heb wel de juiste kleuren geimplementeerd in een stylesheet dat tot stand is gekomen uit een bestaande styleguide.
+
+----------------
+
+### Maandag 10 maart
+Workshop gevolgd over Routing, Request en Response over URL design, Routes en Request parameters gebruiken om data te laden.
+
+### Woensdag 12 maart
+Workshop gevolgd data mapping over het bewerken van een JSON object in Liquid met `map`, `append`, `replace` en meer.
+
+### Vrijdag 14 maart
+Vandaag hebben we een retrospect gedaan waarbij we terugkijken op sprint 8. Ik heb in Portflow gereflecteerd op Methodisch handelen, Communiceren en Probleemoplossend vermogen
+
+-----------
+
+## Sprint 9 (The Web is For Everyone)
+
+### Maandag 17 maart
+Sprintplanning over The Web is for Everyone met uitleg over deze sprint, de leertaak en de werkwijze,
+
+### Woensdag 19 maart
+Workshop UI states over het onwerpen en bouwen van UI states zodat een gebruiker goede feedback krijgt
+
+### Vrijdag 21 maart
+Code/Design-review test de UI states voor het posten en bewaren van data op de server
+
+
 
 
 
