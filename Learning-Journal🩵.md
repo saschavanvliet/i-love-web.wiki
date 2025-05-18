@@ -248,8 +248,40 @@ Het is de laatste dag van de sprint en dat betekent: Retrospect. We kijken dan t
 
 --------------
 
-## Sprint 10
+## Sprint 10 (User Experience)
 
+### Maandag 14 april
+Sprintplanning over User Experience met uitleg over de leertaak en de werkwijze
+
+### Woensdag 16 april
+Presentaties deeltaak Performance audit over het rapporteren van de onderzoekresultaten van de Performance Test.
+Workshop Layout Shift over het ontwerpen en bouwen websites waarbij de layout niet verspringt bij het laden van content
+
+---------------
+
+### Dinsdag 22 april
+Workshop Perceived Performance over lazy loading, loading states en hoe je er voor kan zorgen dat gebruikers een website als snel ervaren,
+
+### Woensdag 23 april
+Workshop Responsive Images over hoe je images kunt gebruiken in je website volgens het principe van Progressive Enhancement,
+
+### Vrijdag 25 april
+Code en design review krijg feedback op de code en ontwerp van je enhanced website, inloop 9:00, start 9:30 (Suus)
+
+-------------
+
+Meivakantie 
+
+-------------
+
+### Dinsdag 6 mei
+Workshop Client-Side scripting voor UX over het toepassen van view-transitions als de ui state in je website moet veranderen,
+
+### Woensdag 7 mei
+Wrap-Up sprint 10 Laatste dingen afmaken, sprint review voorbereiden
+
+### Vrijdag 9 mei
+Retrospect sprint 10 terugkijken op de afgelopen sprint. Reflecteren op Methodisch handelen, Communiceren. Probleemoplossend vermogen
 
 
 
