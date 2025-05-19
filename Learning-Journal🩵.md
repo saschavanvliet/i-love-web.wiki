@@ -170,7 +170,7 @@ Code/Design Review gedaan met verschillende apparaten om te testen of de website
 
 ------------
 
-### Maandag 31 maart
+### Maandag 31 maart (Week 3)
 Workshop gevolgd Client-Side Fetch met Server-side partials over het client-side fetchen van data volgens het principe van Progressive Enhancement. PE is belangrijk omdat een website ten allen tijden moet kunnen functioneren. Ik heb geleerd hoe ik beter in lagen kan werken en ik snap nu het nut van op deze manier werken beter. 
 
 ### Woensdag 2 april
@@ -250,7 +250,7 @@ Het is de laatste dag van de sprint en dat betekent: Retrospect. We kijken dan t
 
 ## Sprint 10 (User Experience)
 
-### Maandag 14 april
+### Maandag 14 april (Week 1)
 Sprintplanning over User Experience met uitleg over de leertaak en de werkwijze
 
 ### Woensdag 16 april
@@ -259,7 +259,7 @@ Workshop Layout Shift over het ontwerpen en bouwen websites waarbij de layout ni
 
 ---------------
 
-### Dinsdag 22 april
+### Dinsdag 22 april (Week 2)
 Workshop Perceived Performance over lazy loading, loading states en hoe je er voor kan zorgen dat gebruikers een website als snel ervaren,
 
 ### Woensdag 23 april
@@ -274,7 +274,7 @@ Meivakantie
 
 -------------
 
-### Dinsdag 6 mei
+### Dinsdag 6 mei (Week 4)
 Workshop Client-Side scripting voor UX over het toepassen van view-transitions als de ui state in je website moet veranderen,
 
 ### Woensdag 7 mei
@@ -282,6 +282,24 @@ Wrap-Up sprint 10 Laatste dingen afmaken, sprint review voorbereiden
 
 ### Vrijdag 9 mei
 Retrospect sprint 10 terugkijken op de afgelopen sprint. Reflecteren op Methodisch handelen, Communiceren. Probleemoplossend vermogen
+
+--------------
+
+## Sprint 11
+
+### Maandag 12 mei (Week 1)
+Ik heb een sprintplanning gehad over Pleasurable UI met uitleg over de leertaak en de werkwijze, samenwerken, taken plannen en MoSCoW bepalen, en met je team aan de slag met de Feature branch Workflow. Dit houdt kortgezegd in dat ik ga leren hoe je makkelijker en gestructureerder kan samenwerken in code. 
+
+### Dinsdag 13 mei 
+Css Weekly gelezen.
+
+### Woensdag 14 mei 
+Workshop Feature Branches & Pull Requests over hoe je met een team kan samenwerken op een code base met behulp van Feature Branches en Pull Requests.
+
+### Donderdag 15 mei
+
+### Vrijdag 16 mei
+Ik heb een Code/Design-review gedaan op de gezamenlijke website en ik heb samen met mijn groepje met Koop en Charley een gesprek gehad over hoe we het beste taken kunnen structureren in issues. Dit blijft altijd een beetje tricky, omdat je het goed wil doen volgens de juiste methode, maar je wil ook graag werken op een manier dat voor jou werkt. Daarom hebben we ervoor gekozen om het projectboard toch op de default wijze te gebruiken. Koop zei dat deze templates al goed genoeg zouden moeten werken. Bovendien kan je in een projectboard via andere 'views' veel duidelijker zien wat je nog moet doen.
 
 
 
