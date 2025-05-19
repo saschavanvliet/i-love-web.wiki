@@ -291,12 +291,13 @@ Retrospect sprint 10 terugkijken op de afgelopen sprint. Reflecteren op Methodis
 Ik heb een sprintplanning gehad over Pleasurable UI met uitleg over de leertaak en de werkwijze, samenwerken, taken plannen en MoSCoW bepalen, en met je team aan de slag met de Feature branch Workflow. Dit houdt kortgezegd in dat ik ga leren hoe je makkelijker en gestructureerder kan samenwerken in code. 
 
 ### Dinsdag 13 mei 
-Css Weekly gelezen.
+Css Weekly gelezen en gekeken naar de code van '[Curved Box Cutouts](https://frontendmasters.com/blog/curved-box-cutouts-in-css/?utm_source=CSS-Weekly&utm_medium=newsletter&utm_campaign=issue-611-may-1-2025&_bhlid=fa3465333dded105c069197cbf21c3645fa94068)'. Ik heb de code overgenomen in mijn i-love-web code en ik ben bezig om hier in mijn website iets leuks mee te doen.
 
 ### Woensdag 14 mei 
-Workshop Feature Branches & Pull Requests over hoe je met een team kan samenwerken op een code base met behulp van Feature Branches en Pull Requests.
+Workshop Feature Branches & Pull Requests gevolgd over hoe je met een team kan samenwerken op een code base met behulp van Feature Branches en Pull Requests. Vandaag hebben we de bugs gefixt met betrekking tot het pullen en pushen van code. Blijkbaar is het namelijk de bedoeling dat je telkens nieuwe branches maakt en daarom kon ik de code van mijn groepsgenoten niet zien. 
 
 ### Donderdag 15 mei
+Ik heb doorgewerkt aan de website.
 
 ### Vrijdag 16 mei
 Ik heb een Code/Design-review gedaan op de gezamenlijke website en ik heb samen met mijn groepje met Koop en Charley een gesprek gehad over hoe we het beste taken kunnen structureren in issues. Dit blijft altijd een beetje tricky, omdat je het goed wil doen volgens de juiste methode, maar je wil ook graag werken op een manier dat voor jou werkt. Daarom hebben we ervoor gekozen om het projectboard toch op de default wijze te gebruiken. Koop zei dat deze templates al goed genoeg zouden moeten werken. Bovendien kan je in een projectboard via andere 'views' veel duidelijker zien wat je nog moet doen.
