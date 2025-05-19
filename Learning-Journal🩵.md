@@ -297,7 +297,7 @@ Css Weekly gelezen en gekeken naar de code van '[Curved Box Cutouts](https://fro
 Workshop Feature Branches & Pull Requests gevolgd over hoe je met een team kan samenwerken op een code base met behulp van Feature Branches en Pull Requests. Vandaag hebben we de bugs gefixt met betrekking tot het pullen en pushen van code. Blijkbaar is het namelijk de bedoeling dat je telkens nieuwe branches maakt en daarom kon ik de code van mijn groepsgenoten niet zien. 
 
 ### Donderdag 15 mei
-Ik heb doorgewerkt aan de website.
+Ik heb doorgewerkt aan de website. Ik vond toevallig in mijn [mailbox](https://leanrada.com/notes/css-only-lqip/?utm_source=CSS-Weekly&utm_medium=newsletter&utm_campaign=issue-610-april-24-2025&_bhlid=1ce64b11788d6b29b396e68e2879990f63b931eb) iets over css image blurry placeholders. Ik wil hier in mijn project mee gaan werken als onderdeel van het skelet layout wat we moeten implementeren.
 
 ### Vrijdag 16 mei
 Ik heb een Code/Design-review gedaan op de gezamenlijke website en ik heb samen met mijn groepje met Koop en Charley een gesprek gehad over hoe we het beste taken kunnen structureren in issues. Dit blijft altijd een beetje tricky, omdat je het goed wil doen volgens de juiste methode, maar je wil ook graag werken op een manier dat voor jou werkt. Daarom hebben we ervoor gekozen om het projectboard toch op de default wijze te gebruiken. Koop zei dat deze templates al goed genoeg zouden moeten werken. Bovendien kan je in een projectboard via andere 'views' veel duidelijker zien wat je nog moet doen.
