@@ -285,7 +285,7 @@ Retrospect sprint 10 terugkijken op de afgelopen sprint. Reflecteren op Methodis
 
 --------------
 
-## Sprint 11
+## Sprint 11 (Pleasurable UI)
 
 ### Maandag 12 mei (Week 1)
 Ik heb een sprintplanning gehad over Pleasurable UI met uitleg over de leertaak en de werkwijze, samenwerken, taken plannen en MoSCoW bepalen, en met je team aan de slag met de Feature branch Workflow. Dit houdt kortgezegd in dat ik ga leren hoe je makkelijker en gestructureerder kan samenwerken in code. 
