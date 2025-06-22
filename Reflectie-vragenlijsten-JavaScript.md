@@ -1,5 +1,5 @@
-## Vragenlijst JavaScript maart 2025
-39 punten!!
+## Vragenlijst Javascript juni 2025
+
 0 pnt - Ik ben hier nog niet aan toe gekomen 🫣
 
 1 pnt - Ik heb hiermee geëxperimenteerd, maar ik weet nog niet goed wat dit is 😅
@@ -8,55 +8,118 @@
 
 3 pnt - I got this 🍗
 
-1. Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt: 2 punten
+- Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
 
-2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt: 1 punt
+- Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen
 
-3. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js: 3 punten
+- Ik kan GET en POST routes aanmaken en request parameters gebruiken
 
-4. Ik kan met commando’s in de terminal een NodeJS project stoppen en starten: 3 punten
+- Ik kan server-side JSON data fetchen uit een REST API
 
-5. Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen: 3 punten
+- Ik kan data uit een REST API filteren of sorteren
 
-6. Ik heb een strategie voor debuggen inNodeJS: 1 punt
+- Ik snap wat het async keyword doet in JavaScript code
 
-7. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen: 1 punt
+- Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
 
-8. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken: 2 punten
+- Ik kan met een client-side fetch een werkend formulier verrijken
 
-9. Ik weet wat request en response argumenten zijn in een functie voor het laden van data: 2 punten
+- Ik kan multi-page en single-page view transitions inzetten en aanpassen
 
-10. Ik heb gebruik gemaakt van een request parameter om specifieke data te laden: 1 punt
+- Ik kan verschillende manieren van responsive images uitleggen en toepassen
 
-11. Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken: 2 punten
+- Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
 
-12. Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina: 1 punt
+- Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
 
-13. Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken: 1 punten
+- Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
 
-14. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view: 3 punten
+- Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
 
-15. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view omHTML te renderen: 2 punten
+- Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
 
-16. Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld: 1 punt
+- Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
 
-17. Ik heb een strategie voor debuggen in Liquid: 1 punt
+- Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
 
-18. Ik kan data fetchen uit eenREST API: 2 punten
+- Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
 
-19. Ik snap het verschil tussen HTTP requests van de methodes GET en POST: 3 punten
+- Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
 
-20. Ik kan data uit eenREST API filteren of sorteren: 1 punt
+- Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
 
-21. Ik snap wat het async keyword doet in JavaScript-code: 2 punten
+- Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
 
-22. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON: 0 punten
+- Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
 
-23. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten: 1 punt
+- Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
 
-24. Ik kan formulier data die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina: 0 punten
+- Ik kan scroll-driven animations inzetten om de UI beter te maken
 
-25. Ik kan formulierdata die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API: 0 punten
+- Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+
+
+
+## Vragenlijst Javascript mei 2025
+
+0 pnt - Ik ben hier nog niet aan toe gekomen 🫣
+
+1 pnt - Ik heb hiermee geëxperimenteerd, maar ik weet nog niet goed wat dit is 😅
+
+2 pnt - Ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen 🤓
+
+3 pnt - I got this 🍗
+
+- Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
+
+- Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen
+
+- Ik kan GET en POST routes aanmaken en request parameters gebruiken
+
+- Ik kan server-side JSON data fetchen uit een REST API
+
+- Ik kan data uit een REST API filteren of sorteren
+
+- Ik snap wat het async keyword doet in JavaScript code
+
+- Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+
+- Ik kan met een client-side fetch een werkend formulier verrijken
+
+- Ik kan multi-page en single-page view transitions inzetten en aanpassen
+
+- Ik kan verschillende manieren van responsive images uitleggen en toepassen
+
+- Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
+
+- Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
+
+- Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
+
+- Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
+
+- Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
+
+- Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
+
+- Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
+
+- Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
+
+- Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
+
+- Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
+
+- Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
+
+- Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
+
+- Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
+
+- Ik kan scroll-driven animations inzetten om de UI beter te maken
+
+- Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+
 
 ## Vragenlijst JavaScript april 2025
  47 punten!!
@@ -119,3 +182,63 @@
 25. Ik kan formulierdata die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API: 2 punten
 
 
+
+## Vragenlijst JavaScript maart 2025
+39 punten!!
+0 pnt - Ik ben hier nog niet aan toe gekomen 🫣
+
+1 pnt - Ik heb hiermee geëxperimenteerd, maar ik weet nog niet goed wat dit is 😅
+
+2 pnt - Ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen 🤓
+
+3 pnt - I got this 🍗
+
+1. Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt: 2 punten
+
+2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt: 1 punt
+
+3. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js: 3 punten
+
+4. Ik kan met commando’s in de terminal een NodeJS project stoppen en starten: 3 punten
+
+5. Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen: 3 punten
+
+6. Ik heb een strategie voor debuggen inNodeJS: 1 punt
+
+7. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen: 1 punt
+
+8. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken: 2 punten
+
+9. Ik weet wat request en response argumenten zijn in een functie voor het laden van data: 2 punten
+
+10. Ik heb gebruik gemaakt van een request parameter om specifieke data te laden: 1 punt
+
+11. Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken: 2 punten
+
+12. Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina: 1 punt
+
+13. Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken: 1 punten
+
+14. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view: 3 punten
+
+15. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view omHTML te renderen: 2 punten
+
+16. Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld: 1 punt
+
+17. Ik heb een strategie voor debuggen in Liquid: 1 punt
+
+18. Ik kan data fetchen uit eenREST API: 2 punten
+
+19. Ik snap het verschil tussen HTTP requests van de methodes GET en POST: 3 punten
+
+20. Ik kan data uit eenREST API filteren of sorteren: 1 punt
+
+21. Ik snap wat het async keyword doet in JavaScript-code: 2 punten
+
+22. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON: 0 punten
+
+23. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten: 1 punt
+
+24. Ik kan formulier data die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina: 0 punten
+
+25. Ik kan formulierdata die is ge-POST door middelvan een POST of PATCH HTTP request opslaan in de REST API: 0 punten
