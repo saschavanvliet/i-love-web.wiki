@@ -24,11 +24,11 @@ Niels Leenheer is een webdeveloper die zich onder andere heeft beziggehouden met
 
 Wat ik vooral meeneem uit zijn verhaal is het idee dat de basiseigenschap van HTML ‘resilience’ is. Dat betekent eigenlijk dat HTML vergevingsgezind is: je mag fouten maken, en toch blijft het web in de basis werken. Het web is gebouwd met het idee dat het voor iedereen toegankelijk moet zijn, wat ik een mooie gedachte vind.
 
-Niels vertelde ook over Tim Berners-Lee, de bedenker van het World Wide Web. Hij was zelf webdeveloper en hij wilde communicatie wereldwijd eenvoudiger maken. Hij schreef een voorstel, een soort plan (een proposal), en dat werd uiteindelijk goedgekeurd. Interessant was dat zijn oorspronkelijke systeem al overeenkomsten had met hoe wij nu HTML schrijven – met tags zoals <a> bijvoorbeeld – al ontbrak toen nog de officiële HTML-tagstructuur zoals wij die nu kennen.
+Niels vertelde ook over Tim Berners-Lee, de bedenker van het World Wide Web. Hij was zelf webdeveloper en hij wilde communicatie wereldwijd eenvoudiger maken. Hij schreef een voorstel, een soort plan (een proposal), en dat werd uiteindelijk goedgekeurd. Interessant was dat zijn oorspronkelijke systeem al overeenkomsten had met hoe wij nu HTML schrijven – met tags zoals ```<a>``` bijvoorbeeld – al ontbrak toen nog de officiële HTML-tagstructuur zoals wij die nu kennen.
 
-Wat ik niet wist: browsers negeren tags of attributen die ze niet kennen. Dat lijkt op het eerste gezicht misschien foutgevoelig, maar juist daardoor blijft het web functioneel, ook als iets niet wordt herkend. Die tags worden namelijk nog steeds opgenomen in de DOM, maar zonder dat de browser er iets mee doet. Een goed voorbeeld hiervan is de <noscript>-tag. Die werkt alleen als JavaScript is uitgeschakeld. Als scripts wél werken, dan wordt de inhoud van <noscript> genegeerd. Het is dus een soort vangnet.
+Wat ik niet wist: browsers negeren tags of attributen die ze niet kennen. Dat lijkt op het eerste gezicht misschien foutgevoelig, maar juist daardoor blijft het web functioneel, ook als iets niet wordt herkend. Die tags worden namelijk nog steeds opgenomen in de DOM, maar zonder dat de browser er iets mee doet. Een goed voorbeeld hiervan is de ```<noscript>```-tag. Die werkt alleen als JavaScript is uitgeschakeld. Als scripts wél werken, dan wordt de inhoud van ```<noscript>``` genegeerd. Het is dus een soort vangnet.
 
-We kregen ook een grappig weetje: de <marquee>-tag (waarmee tekst over het scherm scrollt) stamt nog uit 1995 en wordt technisch gezien nog steeds ondersteund, maar je moet die echt niet meer gebruiken – puur nostalgie dus.
+We kregen ook een grappig weetje: de ```<marquee>```-tag (waarmee tekst over het scherm scrollt) stamt nog uit 1995 en wordt technisch gezien nog steeds ondersteund, maar je moet die echt niet meer gebruiken – puur nostalgie dus.
 
 Verder leerde ik dat er onder de motorkap van een browser een zogenaamde tokenizer zit, die HTML teken voor teken analyseert. Daardoor is HTML zo flexibel. In feite kun je van alles tussen < en > zetten, zolang je tag maar met een normale letter begint.
 
@@ -41,7 +41,7 @@ Wat ik interessant vond, is dat GSAP werkt met timelines, wat het makkelijker ma
 
 Cassie beschreef GSAP als een soort gereedschapskist die vol zit met alles wat je nodig hebt. Het is verleidelijk om alleen de tools te gebruiken die je al kent, maar er zit zoveel meer in dat het de moeite waard is om verder te kijken. Een belangrijk punt dat ze noemde is dat GSAP erg gefocust is op performance, wat het extra aantrekkelijk maakt voor grotere projecten.
 
-Een onderdeel dat zij zelf heel leuk vindt, zijn de GSAP utils – kleine hulpmiddeltjes zoals utils.random(), utils.wrap() of utils.mapRange() die het werken met animaties net wat makkelijker of speelser maken.
+Een onderdeel dat zij zelf heel leuk vindt, zijn de GSAP utils – kleine hulpmiddeltjes zoals ```utils.random()```, ```utils.wrap()``` of ```utils.mapRange()``` die het werken met animaties net wat makkelijker of speelser maken.
 
 Ze zei ook dat animaties eigenlijk bestaan uit wiskunde en “spul”, wat ik wel een grappige manier van uitleggen vond. Daarbij benadrukte ze vooral hoe belangrijk easing is – dus hoe een animatie versnelt of vertraagt. Haar tip was om te beginnen met het verkennen van verschillende easing-types en dat die echt een groot verschil kunnen maken in hoe je animaties aanvoelen. Daarvoor gaf ze ook een handige link mee: [GSAP Easings](https://gsap.com/docs/v3/Eases/).
 
