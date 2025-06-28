@@ -11,55 +11,55 @@
 
 3 pnt - I got this 🍗
 
-- Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
+- Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten: 2 punten
 
-- Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen
+- Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen: 2 punten
 
-- Ik kan GET en POST routes aanmaken en request parameters gebruiken
+- Ik kan GET en POST routes aanmaken en request parameters gebruiken: 3 punten
 
-- Ik kan server-side JSON data fetchen uit een REST API
+- Ik kan server-side JSON data fetchen uit een REST API: 3 punten
 
-- Ik kan data uit een REST API filteren of sorteren
+- Ik kan data uit een REST API filteren of sorteren: 2 punten
 
-- Ik snap wat het async keyword doet in JavaScript code
+- Ik snap wat het async keyword doet in JavaScript code: 2 punten
 
-- Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+- Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON: 2 punten
 
-- Ik kan met een client-side fetch een werkend formulier verrijken
+- Ik kan met een client-side fetch een werkend formulier verrijken: 3 punten
 
-- Ik kan multi-page en single-page view transitions inzetten en aanpassen
+- Ik kan multi-page en single-page view transitions inzetten en aanpassen: 2 punten
 
-- Ik kan verschillende manieren van responsive images uitleggen en toepassen
+- Ik kan verschillende manieren van responsive images uitleggen en toepassen: 3 punten
 
-- Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
+- Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen: 3 punten
 
-- Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
+- Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement: 2 punten
 
-- Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
+- Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers: 2 punten
 
-- Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
+- Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten: 2 punten
 
-- Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
+- Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop: 2 punten
 
-- Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
+- Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen: 3 punten
 
-- Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
+- Ik weet hoe ik formulieren pro-actief kan valideren met client-side code: 2 punten
 
-- Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
+- Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf: 1 punt
 
-- Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
+- Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen: 2 punten
 
-- Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
+- Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren: 1 punt
 
-- Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
+- Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen: 1 punt
 
-- Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
+- Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren: 2 punten
 
-- Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
+- Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen: 2 punten
 
-- Ik kan scroll-driven animations inzetten om de UI beter te maken
+- Ik kan scroll-driven animations inzetten om de UI beter te maken: 0 punten
 
-- Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+- Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS: 2 punten
 
 
 
@@ -73,55 +73,55 @@
 
 3 pnt - I got this 🍗
 
-- Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
+- Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten: 1 punt
 
-- Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen
+- Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen: 1 punt
 
-- Ik kan GET en POST routes aanmaken en request parameters gebruiken
+- Ik kan GET en POST routes aanmaken en request parameters gebruiken: 2 punten
 
-- Ik kan server-side JSON data fetchen uit een REST API
+- Ik kan server-side JSON data fetchen uit een REST API: 2 punten
 
-- Ik kan data uit een REST API filteren of sorteren
+- Ik kan data uit een REST API filteren of sorteren: 1 punt
 
-- Ik snap wat het async keyword doet in JavaScript code
+- Ik snap wat het async keyword doet in JavaScript code: 1 punt
 
-- Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+- Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON: 0 punten
 
-- Ik kan met een client-side fetch een werkend formulier verrijken
+- Ik kan met een client-side fetch een werkend formulier verrijken: 0 punten
 
-- Ik kan multi-page en single-page view transitions inzetten en aanpassen
+- Ik kan multi-page en single-page view transitions inzetten en aanpassen: 0 punten
 
-- Ik kan verschillende manieren van responsive images uitleggen en toepassen
+- Ik kan verschillende manieren van responsive images uitleggen en toepassen: 0 punten
 
-- Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
+- Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen: 1 punt
 
-- Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
+- Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement: 2 punten
 
-- Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
+- Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers: 2 punten
 
-- Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
+- Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten: 1 punt
 
-- Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
+- Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop: 1 punt
 
-- Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
+- Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen: 0 punten
 
-- Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
+- Ik weet hoe ik formulieren pro-actief kan valideren met client-side code: 0 punten
 
-- Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
+- Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf: 1 punt
 
-- Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
+- Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen: 0 punten
 
-- Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
+- Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren: 0 punten
 
-- Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
+- Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen: 1 punt
 
-- Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
+- Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren: 0 punten
 
-- Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
+- Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen: 2 punten
 
-- Ik kan scroll-driven animations inzetten om de UI beter te maken
+- Ik kan scroll-driven animations inzetten om de UI beter te maken: 0 punten
 
-- Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+- Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS: 1 punt
 
 
 ## Vragenlijst JavaScript april 2025
