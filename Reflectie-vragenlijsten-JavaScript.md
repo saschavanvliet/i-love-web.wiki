@@ -1,7 +1,17 @@
 # Reflectie
+## Reflectie sprint 12 ten opzichte van sprint 10
 
+De afgelopen periode heb ik flinke stappen gezet in mijn ontwikkeling als webdeveloper. Eind mei 2025 was ik nog minder bij met de stof die mij geleerd was. Veel onderwerpen voelden toen nog als “nieuw terrein” (ik had er wel al van gehoord, maar verder nog niet echt toegepast) en mijn scores lagen voornamelijk op 0 of 1 punten. Inmiddels merk ik dat ik meer grip heb gekregen op zowel de basis als een aantal meer ingewikkelde onderwerpen, en dat zie je ook terug in mijn huidige zelfbeoordeling.
+
+Wat vooral opvalt is dat ik op veel onderdelen nu 2 punten scoor, wat betekent dat ik de stof begrijp en vaak al (deels) zelfstandig kan toepassen. Bij een aantal onderdelen zit ik zelfs al op niveau 3, bijvoorbeeld bij het werken met REST API’s, het gebruiken van GitHub feature branches, en het verbeteren van performance. Dit zijn taken die ik nu met iets meer vertrouwen oppak en waarbij ik het gevoel heb dat ik weet wat ik doe. Ook het verrijken van formulieren met client-side JavaScript gaat me goed af, iets waar ik eerder nog helemaal niet aan toe was gekomen.
+
+Een groot verschil met het begin is dat ik me minder laat afschrikken door complexere concepten, en steeds vaker de vertaalslag kan maken van theorie naar praktijk. Tegelijkertijd zie ik ook nog duidelijke groeigebieden, zoals scroll-driven animaties, het proactief valideren van formulieren en het verdiepen in JavaScript-concepten als promises, async/await en de event loop. Deze onderdelen wil ik de komende tijd verder gaan verkennen.
+
+Kortom: ik zie duidelijke progressie in mijn kennis én vaardigheden, en ik voel me steeds zekerder in mijn rol als developer. Er is nog genoeg te leren, maar ik ben trots op de weg die ik tot nu toe heb afgelegd.
 
 ## Vragenlijst Javascript juni 2025
+
+Totaal aantal punten: 54
 
 0 pnt - Ik ben hier nog niet aan toe gekomen 🫣
 
@@ -64,6 +74,8 @@
 
 
 ## Vragenlijst Javascript mei 2025
+
+Totaal aantal punten: 21
 
 0 pnt - Ik ben hier nog niet aan toe gekomen 🫣
 
