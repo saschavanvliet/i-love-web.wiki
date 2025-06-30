@@ -302,6 +302,61 @@ Ik heb doorgewerkt aan de website. Ik vond toevallig in mijn [mailbox](https://l
 ### Vrijdag 16 mei
 Ik heb een Code/Design-review gedaan op de gezamenlijke website en ik heb samen met mijn groepje met Koop en Charley een gesprek gehad over hoe we het beste taken kunnen structureren in issues. Dit blijft altijd een beetje tricky, omdat je het goed wil doen volgens de juiste methode, maar je wil ook graag werken op een manier dat voor jou werkt. Daarom hebben we ervoor gekozen om het projectboard toch op de default wijze te gebruiken. Koop zei dat deze templates al goed genoeg zouden moeten werken. Bovendien kan je in een projectboard via andere 'views' veel duidelijker zien wat je nog moet doen.
 
+------------------
+
+### Maandag 19 mei (Week 2)
+Op deze dag stond een workshop over de pleasurable laag op het programma. Specifiek over het ontwerpen en bouwen van een van interactie met deze laag. We hebben in Figma schetsen gemaakt en we hebben deze ook laten animeren zonder de schets al te bouwen. 
+
+### Dinsdag 20 mei
+Vandaag heb ik doorgewerkt aan het schetsen van mijn interactie en ik heb ook nagedacht over hoe ik de interactie ga maken. 
+
+### Woensdag 21 mei
+Vandaag heb ik een workshop gevolgd over Client-Side scripting voor UX met verschillende technieken die je kan gebruiken om de interface pleasurable te maken. We hebben prototypes van elkaar bekeken en we hebben een aparte feature branch gemaakt in de gezamenlijke repo om de interactie vervolgens te kunnen bouwen.
+
+### Donderdag 22 mei
+Verder gewerkt aan de website en aan de interactie. 
+
+### Vrijdag 23 mei
+We hebben een standup gehouden en afgesproken dat maandag alle feature branches af zijn zodat we aan de hand van pull-requests alles tot een website kunnen samenvoegen.
+
+---------------
+
+### Maandag 26 mei
+Vandaag zijn we met het samenwerkingsgroepje weer begonnen met een standup. We hebben pull-requests samengevoegd en we hebben overlegd over de vervolgstappen. Er kwamen wel problemen naar boven omdat sommige dingen niet goed mergden... Daar hebben we nog even de tijd voor.
+
+### Dinsdag 27 mei
+Vandaag hebben we zoveel mogelijk bugs geprobeerd op te lossen. We willen zoveel mogelijk kunnen laten zien ook met betrekking tot functionaliteit. We hebben de Readme geschreven om ons voor te bereiden op de sprint review.
+
+### Woensdag 28 mei
+Vandaag hadden we de sprint review. We hebben de Readme gepresenteerd aan de opdrachtgever en we hebben uitgelegd wat we hebben gemaakt.
+
+-------------
+
+### Maandag 2 juni
+Vandaag stond een sprintplanning op het programma. We hebben besproken wat ons deze sprint te wachten staat. Na de sprint planning kregen we uitgelegd dat we een nieuwe opdrachtgever zouden krijgen en dat we daar in de middag gelijk heen zouden moeten gaan.
+
+### Woensdag 4 juni
+Ik heb mijn planning besproken met een leraar (Koop) en ik heb gekeken of ik bijvoorbeeld mijn issues en projectboard goed had georganiseerd. 
+
+### Vrijdag 6 juni
+Ik heb verder gewerkt aan mijn website. Ik ben bezig met paginering begrijpen.
+
+-----------
+
+### Woensdag 11 juni 
+Workshop over gebruikerservaring. Het is belangrijk dat elke gebruiker goed op mijn website kan navigeren.
+
+### Maandag 16 juni
+Ik heb vandaag mijn code gerefactord. Ik heb ervoor gezorgd dat mijn html en css netjes en begrijpelijk is.
+
+### Woensdag 18 juni
+Ik heb mij voorbereid op de sprint review. Ik heb de laatste dingen opgelost mbt code.
+
+### Vrijdag 20 juni
+Retrospect gehad. Begonnen met dingen klaarzetten om in te leveren in Portflow.
+
+
+
 
 
 
